@@ -1,0 +1,6 @@
+#!/usr/bin/python3
+# FortiGate Dynamic Firewall Control launcher
+import sys
+sys.path.insert(0, "/usr/lib/fgt-dfc")
+from fgt_dfc.cli import main
+sys.exit(main())

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=FortiGate Dynamic Firewall Control
+GenericName=Firewall Policy Control
+Comment=Enable, disable and check FortiGate firewall policies
+Exec=fgt-dfc
+Icon=io.github.fgtdfc.FgtDfc
+Terminal=false
+Categories=Network;System;GTK;GNOME;
+Keywords=fortigate;fortinet;firewall;policy;fgt-dfc;
+StartupNotify=true
+DBusActivatable=false

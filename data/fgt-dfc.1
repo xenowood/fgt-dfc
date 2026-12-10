@@ -1,0 +1,21 @@
+.TH FGT-DFC 1 "December 2026" "fgt-dfc 1.0.1" "User Commands"
+.SH NAME
+fgt-dfc \- FortiGate Dynamic Firewall Control
+.SH SYNOPSIS
+.B fgt-dfc
+.br
+.B fgt-dfc list
+.br
+.B fgt-dfc
+.RB { status | enable | disable }
+.I rule
+.SH DESCRIPTION
+Without arguments, opens the GTK4 graphical interface. With a command, works
+from the terminal using the same saved connection settings and rules.
+.I rule
+is a saved rule's label or the exact FortiGate policy name.
+.SH FILES
+.TP
+.I ~/.config/fgt-dfc/config.json
+FortiGate address, port, TLS and timeout settings, and the saved rule list.
+The API token is stored in the GNOME keyring (libsecret).
