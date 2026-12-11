@@ -1,11 +1,9 @@
 # FortiGate Dynamic Firewall Control
 
 FortiGate Dynamic Firewall Control (`fgt-dfc`) is a desktop app for Ubuntu that switches selected
-FortiGate firewall policies on and off and shows their live status. It talks to the FortiOS REST API
-directly, so it replaces a PowerShell script like `dynfw.ps1` without needing PowerShell.
+FortiGate firewall policies on and off and shows their live status using the FortiOS REST API.
 
-Save the policies you toggle often (for example a BitTorrent or DC++ inbound rule) once. After
-that, opening the app shows whether each one is enabled, and one click changes it.
+Save the policies you toggle often once. After that, opening the app shows whether each one is enabled, and one click changes it.
 
 <p align="center">
   <img src="docs/screenshot-main.png" alt="Main window with the connection card, three saved rules with status badges and the Enable, Disable and Status buttons" width="760">
